@@ -1,0 +1,10 @@
+[
+  {
+    "faculty_id": 1,
+    "faculty_name": "Information Technology"
+  },
+  {
+    "faculty_id": 2,
+    "faculty_name": "Business Administration"
+  }
+]

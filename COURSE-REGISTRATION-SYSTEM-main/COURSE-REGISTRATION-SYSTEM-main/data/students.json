@@ -1,0 +1,12 @@
+[
+  {
+    "student_id": 1,
+    "user_id": 2,
+    "faculty_id": 1
+  },
+  {
+    "student_id": 2,
+    "user_id": 4,
+    "faculty_id": 2
+  }
+]

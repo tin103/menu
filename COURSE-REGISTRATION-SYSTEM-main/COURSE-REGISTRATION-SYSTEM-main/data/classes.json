@@ -1,0 +1,156 @@
+[
+  {
+    "class_id": 1,
+    "course_id": 1,
+    "lecturer_id": 1,
+    "maxStudents": 40,
+    "registeredStudents": 39
+  },
+  {
+    "class_id": 2,
+    "course_id": 2,
+    "lecturer_id": 1,
+    "maxStudents": 40,
+    "registeredStudents": 40
+  },
+  {
+    "class_id": 3,
+    "course_id": 5,
+    "lecturer_id": 1,
+    "maxStudents": 45,
+    "registeredStudents": 20
+  },
+  {
+    "class_id": 4,
+    "course_id": 6,
+    "lecturer_id": 1,
+    "maxStudents": 45,
+    "registeredStudents": 44
+  },
+  {
+    "class_id": 5,
+    "course_id": 7,
+    "lecturer_id": 1,
+    "maxStudents": 40,
+    "registeredStudents": 10
+  },
+  {
+    "class_id": 6,
+    "course_id": 8,
+    "lecturer_id": 1,
+    "maxStudents": 45,
+    "registeredStudents": 5
+  },
+  {
+    "class_id": 7,
+    "course_id": 9,
+    "lecturer_id": 1,
+    "maxStudents": 35,
+    "registeredStudents": 35
+  },
+  {
+    "class_id": 8,
+    "course_id": 10,
+    "lecturer_id": 1,
+    "maxStudents": 35,
+    "registeredStudents": 12
+  },
+  {
+    "class_id": 9,
+    "course_id": 11,
+    "lecturer_id": 1,
+    "maxStudents": 40,
+    "registeredStudents": 18
+  },
+  {
+    "class_id": 10,
+    "course_id": 3,
+    "lecturer_id": 2,
+    "maxStudents": 35,
+    "registeredStudents": 10
+  },
+  {
+    "class_id": 11,
+    "course_id": 4,
+    "lecturer_id": 2,
+    "maxStudents": 30,
+    "registeredStudents": 5
+  },
+  {
+    "class_id": 12,
+    "course_id": 12,
+    "lecturer_id": 2,
+    "maxStudents": 40,
+    "registeredStudents": 16
+  },
+  {
+    "class_id": 13,
+    "course_id": 13,
+    "lecturer_id": 2,
+    "maxStudents": 40,
+    "registeredStudents": 14
+  },
+  {
+    "class_id": 14,
+    "course_id": 14,
+    "lecturer_id": 2,
+    "maxStudents": 45,
+    "registeredStudents": 20
+  },
+  {
+    "class_id": 15,
+    "course_id": 15,
+    "lecturer_id": 2,
+    "maxStudents": 45,
+    "registeredStudents": 45
+  },
+  {
+    "class_id": 16,
+    "course_id": 16,
+    "lecturer_id": 2,
+    "maxStudents": 40,
+    "registeredStudents": 8
+  },
+  {
+    "class_id": 17,
+    "course_id": 17,
+    "lecturer_id": 2,
+    "maxStudents": 35,
+    "registeredStudents": 11
+  },
+  {
+    "class_id": 18,
+    "course_id": 18,
+    "lecturer_id": 2,
+    "maxStudents": 40,
+    "registeredStudents": 7
+  },
+  {
+    "class_id": 19,
+    "course_id": 20,
+    "lecturer_id": 2,
+    "maxStudents": 50,
+    "registeredStudents": 0
+  },
+  {
+    "class_id": 20,
+    "course_id": 19,
+    "lecturer_id": 2,
+    "maxStudents": 34,
+    "registeredStudents": 0
+  },
+  {
+    "class_id": 21,
+    "course_id": 19,
+    "lecturer_id": 7,
+    "maxStudents": 0,
+    "registeredStudents": 0
+  },
+  {
+    "class_id": 22,
+    "course_id": 20,
+    "lecturer_id": 1,
+    "maxStudents": 40,
+    "registeredStudents": 39
+  }
+]
